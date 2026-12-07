@@ -14,6 +14,7 @@ _The preset selection: sixteen editable starters in a responsive card grid, the 
 - **Website:** [carsteneu.github.io/greenTile](https://carsteneu.github.io/greenTile/)
 - **Video tour (6 min):** [YouTube](https://youtu.be/niI0LHYb1A8)
 - **All features at a glance:** [FEATURES.md](FEATURES.md)
+- **Questions, ideas, feedback:** [Discussions](https://github.com/carsteneu/greenTile/discussions) — bugs go to [Issues](https://github.com/carsteneu/greenTile/issues)
 
 ## Installation
 
