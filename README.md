@@ -222,6 +222,8 @@ The starting point was gTile's shipped bundle `5.4/gTile.js`. The extension skel
 
 greenTile has been largely rebuilt. Nearly unchanged code inherited from gTile accounts for **less than 1% of today's runtime code** in the source comparison described below. Several gTile-derived helpers remain, and the project's original attribution and GPL licensing are unchanged.
 
+greenTile is written with substantial help from AI coding tools. Every change is reviewed and tested on real hardware and in virtual machines, and every release is built, checked and published by hand; the design, the tests and the responsibility stay with the maintainer.
+
 <details>
 <summary>Source comparison: scope and method</summary>
 
